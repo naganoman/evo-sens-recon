@@ -1,4 +1,9 @@
-"""Snapshots, time windows, the sensor pool and the cross-validation split."""
+"""Snapshots, time windows, the sensor pool and the cross-validation split.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
+"""
 
 import numpy as np
 from scipy.ndimage import binary_dilation

@@ -1,4 +1,9 @@
-"""Training of the reconstruction model on the snapshots within the training window."""
+"""Training of the reconstruction model on the snapshots within the training window.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
+"""
 
 import argparse
 import json
@@ -130,7 +135,7 @@ def run(cfg: dict, out: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("config", help="YAML with the data, model and train sections")
     parser.add_argument("--out", type=Path, required=True, help="output directory")
     parser.add_argument("--set", nargs="*", default=[], metavar="SECTION.KEY=VALUE", help="override config values")

@@ -1,4 +1,9 @@
-"""Sensor layouts: random draws for training and the local random walk for the evolution."""
+"""Sensor layouts: random draws for training and the local random walk for the evolution.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
+"""
 
 import itertools
 

@@ -17,6 +17,10 @@ out/<experiment>/evolve/<train name>/<name>.
 
     uv run python scripts/run_sweep.py configs/ex1_g2_nsnw          # print the commands
     uv run python scripts/run_sweep.py configs/ex1_g2_nsnw --run    # run them one after another
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
 """
 
 import argparse

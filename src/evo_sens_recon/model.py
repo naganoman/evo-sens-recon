@@ -1,4 +1,9 @@
-"""Reconstruction model F(s, X; W): sensor readings at arbitrary locations -> global field."""
+"""Reconstruction model F(s, X; W): sensor readings at arbitrary locations -> global field.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
+"""
 
 import jax
 import jax.numpy as jnp

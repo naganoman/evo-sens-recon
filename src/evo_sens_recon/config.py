@@ -1,4 +1,9 @@
-"""Run configuration: YAML sections `data`, `model`, `train` and `evolve`."""
+"""Run configuration: YAML sections `data`, `model`, `train` and `evolve`.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
+"""
 
 import dataclasses
 import typing

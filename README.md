@@ -108,3 +108,7 @@ uv run python scripts/run_sweep.py configs/ex1_g2_nsnw --run    # run them one a
 | `evolve.sigma_s` | $`\sigma_s`$ | edge threshold of the penalty, relative to the median gradient |
 | `evolve.sigma_n` | $`\sigma_n`$ | standard deviation of the sensor noise, in the units of the data |
 | `evolve.noise_seed` | | seed of the sensor noise |
+
+## Disclaimer
+
+Authors provide no guarantees for this code. Use as-is and for academic research use only; no commercial use allowed without permission. The code is written for educational clarity and not for speed.

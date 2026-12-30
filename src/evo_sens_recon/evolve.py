@@ -7,6 +7,10 @@ At every step the update dW/dt solves the least-squares problem
 
 with LSMR, and W_{n+1} = W_n + dt dW/dt. J is applied matrix-free through
 forward- and reverse-mode automatic differentiation of the model output.
+
+Authors provide no guarantees for this code. Use as-is and for academic research
+use only; no commercial use allowed without permission. The code is written for
+educational clarity and not for speed.
 """
 
 import argparse
